@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+body {
+    background-color: rgb(81, 2, 2);
+    min-height: 100vh;
+    color: white;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: brown;
+}
+nav {
+    padding: 20px;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    /* align-items: center; */
+}
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+.services {
+    position: relative;
+}
+.services ul {
+    position: absolute;
+    visibility: hidden;
+    padding: 16px;
+    display: flex;
+    background-color: brown;
+    width: max-content;
+    left: 0;
+    top: 100%;
+    z-index: 10;
+    flex-direction: column;
+    opacity: 0;
+    border-radius: 12px;
+    align-items: flex-start;
+    transition: opacity .3s ease, visibility .300s ease;
+}
+.services:hover ul,
+.services:focus-within ul {
+    visibility: visible;
+    opacity: 1;
+}
